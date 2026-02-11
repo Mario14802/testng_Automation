@@ -1,0 +1,39 @@
+<!--
+    TestNG XML Suite File
+    This file controls which tests run, how they run, and execution structure.
+-->
+
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<!--
+    SUITE = highest level container.
+    You can think of it as the full execution plan.
+-->
+<suite name="Selenium Automation Suite">
+
+    <!--
+        TEST = logical group of test classes.
+        You can have multiple <test> blocks inside one suite.
+        Useful for grouping like:
+            - Smoke Tests
+            - Regression Tests
+            - API Tests
+    -->
+    <test name="All Web Tests">
+
+        <!--
+            CLASSES = container for Java test classes.
+        -->
+        <classes>
+
+            <!--
+                CLASS = full package name + class name.
+                Must match EXACTLY your Java package and class.
+            -->
+            <class name="org.example.test.sele"/>
+
+        </classes>
+
+    </test>
+
+</suite>
